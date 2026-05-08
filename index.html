@@ -1,0 +1,442 @@
+# Ebrar Romantic Mini Site 🤍
+
+## 1. Создай папку
+
+Например:
+
+```txt
+ebrar-site
+```
+
+---
+
+## 2. Внутри создай файл:
+
+```txt
+index.html
+```
+
+---
+
+## 3. Вставь ВЕСЬ ЭТОТ КОД В index.html
+
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ebrar 🤍</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+scroll-behavior:smooth;
+}
+
+section{
+min-height:100vh;
+padding:40px 20px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+h1{
+font-size:2rem;
+margin-bottom:20px;
+line-height:1.5;
+font-weight:600;
+}
+
+p{
+max-width:700px;
+line-height:1.8;
+font-size:1rem;
+opacity:0.9;
+}
+
+.card{
+background:rgba(255,255,255,0.03);
+border:1px solid rgba(255,255,255,0.08);
+padding:25px;
+border-radius:24px;
+backdrop-filter:blur(8px);
+box-shadow:0 0 30px rgba(255,255,255,0.03);
+max-width:800px;
+width:100%;
+}
+
+button{
+padding:15px 25px;
+border:none;
+border-radius:14px;
+background:#111;
+color:white;
+margin:10px;
+font-size:1rem;
+cursor:pointer;
+transition:0.3s;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+button:hover{
+transform:scale(1.05);
+background:#1d1d1d;
+}
+
+.hidden-no{
+opacity:0.15;
+font-size:0.8rem;
+}
+
+img{
+max-width:100%;
+border-radius:20px;
+margin-top:20px;
+}
+
+textarea{
+width:100%;
+max-width:500px;
+height:120px;
+margin-top:20px;
+padding:15px;
+background:#111;
+color:white;
+border:1px solid rgba(255,255,255,0.1);
+border-radius:16px;
+}
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+pointer-events:none;
+top:0;
+left:0;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+color:rgba(255,255,255,0.08);
+animation:float 12s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateY(-100vh);
+opacity:0;
+}
+}
+
+.small{
+font-size:0.9rem;
+opacity:0.7;
+margin-top:10px;
+}
+
+.audio-box{
+margin-top:20px;
+width:100%;
+max-width:500px;
+}
+
+.tags{
+margin-top:25px;
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+}
+
+.tag{
+padding:10px 15px;
+border-radius:30px;
+background:#101010;
+border:1px solid rgba(255,255,255,0.08);
+font-size:0.9rem;
+}
+</style>
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<section>
+<div class="card">
+<h1>
+Eğer bu bağlantıya geçtiysen,
+bana güvendiğin anlamına geliyor
+ve ben bunun değerini gerçekten biliyorum 🤍
+</h1>
+
+<p>
+Bu mini siteyi senin için yaptım.<br><br>
+Burada her şey tamamen gizli ve sadece bizim için.
+</p>
+
+<div class="tags">
+<div class="tag">Türkiye 🇹🇷</div>
+<div class="tag">Ukrayna 🇺🇦</div>
+<div class="tag">Fenerbahçe 💙💛</div>
+<div class="tag">Real Madrid 🤍</div>
+<div class="tag">Audi RS7 🖤</div>
+<div class="tag">Limon 🍋</div>
+<div class="tag">SUKA 😭</div>
+<div class="tag">LAMBA 💡</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>
+Bu şarkıyı seviyorum…<br>
+Ve senin gözlerini de seviyorum.<br>
+Onlara gerçekten aşığım 🤍
+</h1>
+
+<img src="eyes.jpg" alt="eyes">
+
+<div class="audio-box">
+<audio controls style="width:100%; margin-top:20px;">
+<source src="eyesdontlie.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<p class="small">
+Isabel LaRosa – eyes don't lie
+</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>Bilmeni istiyorum</h1>
+
+<p>
+Seni asla incitmek ya da sana zarar vermek gibi bir düşüncem olmadı.<br><br>
+Eğer hata yaptıysam, eğer seni üzdüysem
+bu isteyerek değildi…<br><br>
+Sadece seni kaybetmekten korktuğum içindi.
+</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>İyi ki varsın Ebrar 🤍</h1>
+
+<p>
+Türkiye'de sık söylersiniz ya,
+“İyi ki varsın” diye…<br><br>
+Sen benim için gerçekten çok özelsin.<br><br>
+Tüm kırgınlıkları ve yanlış anlaşılmaları geride bırakıp
+birbirimizi yeniden tanıyalım istiyorum.<br><br>
+Birlikte vakit geçirelim.
+Belki internetten başlayan bu şey,
+gerçek bir hikâyeye dönüşür.
+</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>Nasıl hissediyorsun?</h1>
+
+<div>
+<button onclick="setMood('Mutlu')">Mutlu 🥰</button>
+<button onclick="setMood('Normal')">Normal 🙂</button>
+<button onclick="badMood()">Kötü ☹️</button>
+</div>
+
+<p id="responseText" style="margin-top:20px"></p>
+
+<div id="badMoodBox" style="display:none; width:100%; margin-top:20px;">
+<textarea id="message" placeholder="Neden böyle hissediyorsun?"></textarea>
+<br>
+<button onclick="sendMessage()">Gönder</button>
+</div>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>
+Biliyorum…
+</h1>
+
+<p>
+Bazen bana kırılıyorsun ama söylemiyorsun :)<br><br>
+Bazen gerçekten haklısın,
+bazen de biraz dram yapıyorsun ahaha 😭<br><br>
+ama ne olursa olsun,
+her şey için özür dilerim. <3
+</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>Bana güveniyor musun?</h1>
+
+<button onclick="sendTrust('Evet')">Evet 🤍</button>
+<button onclick="sendTrust('Hayır')">Hayır</button>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>
+Seni seviyorum 💌 🤪 😍
+</h1>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>Tekrar deneyelim mi?</h1>
+
+<button onclick="retry('Evet')">Deneyelim 🤍</button>
+<button onclick="retry('Tabii')">Evet, deneyelim 🥹</button>
+<button onclick="retry('Olur')">Neden olmasın 😭</button>
+<br>
+<button class="hidden-no" onclick="fakeNo()">Hayır yaa</button>
+
+<p id="noText" style="margin-top:20px"></p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>
+Bugün cuma…<br><br>
+Harika bir gün.
+Birlikte film izleyelim mi?
+</h1>
+
+<button onclick="movieYes()">Evet 🎬</button>
+<button onclick="movieYes()">Evet 🍿</button>
+
+<p id="movieText" style="margin-top:20px"></p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>
+Sen benim en güzel şansımsın 🤍
+</h1>
+
+<p>
+Bir gün seninle Türkiye'yi gezmek istiyorum.<br>
+İstanbul'da yürümek.<br>
+Birlikte limonata içmek 🍋<br>
+Arabada müzik açmak.<br>
+Ve sadece seninle huzurlu hissetmek.
+</p>
+</div>
+</section>
+
+<script>
+const scriptURL = "https://script.google.com/macros/s/AKfycby9_Sl4wemD0v3_heB5qeFoOo2pWJaCjG0MRl5JAa83OFp0VnlgT9Xqio1zn-jNZtqc/exec";
+
+fetch(scriptURL, {
+method: 'POST',
+body: JSON.stringify({
+message: 'User opened the site'
+})
+});
+
+function setMood(mood){
+document.getElementById('responseText').innerText = 'Bunu bilmek güzel 🥰';
+
+fetch(scriptURL, {
+method:'POST',
+body: JSON.stringify({ mood })
+});
+}
+
+function badMood(){
+document.getElementById('responseText').innerText = 'Neden böyle hissediyorsun? ☹️';
+document.getElementById('badMoodBox').style.display='block';
+
+fetch(scriptURL, {
+method:'POST',
+body: JSON.stringify({ mood:'Kötü' })
+});
+}
+
+function sendMessage(){
+const message = document.getElementById('message').value;
+
+fetch(scriptURL, {
+method:'POST',
+body: JSON.stringify({ message })
+});
+
+alert('Teşekkür ederim 🤍');
+}
+
+function sendTrust(answer){
+fetch(scriptURL, {
+method:'POST',
+body: JSON.stringify({ trust: answer })
+});
+
+alert('Bu benim için çok önemli 🤍');
+}
+
+function retry(answer){
+fetch(scriptURL, {
+method:'POST',
+body: JSON.stringify({ retry: answer })
+});
+
+alert('Bunu duyduğuma sevindim 😭🤍');
+}
+
+function fakeNo(){
+document.getElementById('noText').innerText = 'Yok öyle 😭 Tekrar dene ahahaha';
+window.scrollTo({ top: document.body.scrollHeight - 800, behavior:'smooth' });
+}
+
+function movieYes(){
+document.getElementById('movieText').innerText = 'Harika 😭 O zaman filmi Instagram’da seçeriz 🤍';
+}
+
+for(let i=0;i<25;i++){
+const heart = document.createElement('div');
+heart.classList.add('heart');
+heart.innerHTML='🤍';
+heart.style.left=Math.random()*100+'vw';
+heart.style.fontSize=Math.random()*20+10+'px';
+heart.style.animationDuration=Math.random()*10+8+'s';
+document.querySelector('.hearts').appendChild(heart);
+}
+</script>
+
+</body>
+</html>
